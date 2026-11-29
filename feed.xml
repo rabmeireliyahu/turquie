@@ -586,5 +586,14 @@
       <itunes:duration>00:52:06</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Beto Turquie · La rosa de januka</title>
+      <description>Rab Beto Turquie · La rosa de januka</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-turquie/Rab%20Beto%20Turquie%20%C2%B7%20La%20rosa%20de%20januka.mp3" length="15333548" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Beto Turquie · La rosa de januka.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 09:45:09 -0000</pubDate>
+      <itunes:duration>00:15:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
