@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
-    <title>Rab Beto Turquie</title>
-    <description>Shiurim de Rab Beto Turquie. Otzar HaTorah - אוצר התורה</description>
+    <title>Rab Abraham Beto Turquie</title>
+    <description>Shiurim de Rab Abraham Beto Turquie. Otzar HaTorah - אוצר התורה</description>
+    <itunes:summary>Shiurim de Rab Abraham Beto Turquie. Otzar HaTorah - אוצר התורה</itunes:summary>
     <link>https://rabmeireliyahu.github.io/turquie</link>
     <language>es</language>
-    <itunes:author>Rab Beto Turquie</itunes:author>
+    <itunes:author>Rab Abraham Beto Turquie</itunes:author>
     <itunes:owner><itunes:name>Rab Beto Turquie</itunes:name><itunes:email>rabmeireliyahu@gmail.com</itunes:email></itunes:owner>
-    <itunes:image href="https://rabmeireliyahu.github.io/turquie/portada_202611091213.jpg"/>
+    <itunes:image href="https://rabmeireliyahu.github.io/turquie/portada_202612011329.jpg"/>
     <itunes:category text="Religion &amp; Spirituality"/>
     <itunes:explicit>false</itunes:explicit>
       <item>
