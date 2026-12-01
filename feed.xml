@@ -595,5 +595,23 @@
       <itunes:duration>00:15:58</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Beto Turquie · Vayesheb 1</title>
+      <description>Rab Beto Turquie · Vayesheb 1</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-turquie/Rab%20Beto%20Turquie%20%C2%B7%20Vayesheb%201.mp3" length="38692268" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Beto Turquie · Vayesheb 1.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 22:47:07 -0000</pubDate>
+      <itunes:duration>00:40:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rab Beto Turquie · Temario perashat vayesheb</title>
+      <description>Rab Beto Turquie · Temario perashat vayesheb</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-turquie/Rab%20Beto%20Turquie%20%C2%B7%20Temario%20perashat%20vayesheb.mp3" length="56090924" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Beto Turquie · Temario perashat vayesheb.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 22:47:17 -0000</pubDate>
+      <itunes:duration>00:58:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
