@@ -614,5 +614,14 @@
       <itunes:duration>00:58:25</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Abraham Beto Turquie · Vayesheb 2</title>
+      <description>Rab Abraham Beto Turquie · Vayesheb 2</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-turquie/Rab%20Abraham%20Beto%20Turquie%20%C2%B7%20Vayesheb%202.mp3" length="46656428" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Abraham Beto Turquie · Vayesheb 2.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 20:58:25 -0000</pubDate>
+      <itunes:duration>00:48:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
