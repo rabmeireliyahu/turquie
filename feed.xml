@@ -641,5 +641,14 @@
       <itunes:duration>00:39:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Abraham Beto Turquie · Miketz 2</title>
+      <description>Rab Abraham Beto Turquie · Miketz 2</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-turquie/Rab%20Abraham%20Beto%20Turquie%20%C2%B7%20Miketz%202.mp3" length="33250220" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Abraham Beto Turquie · Miketz 2.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 20:06:54 -0000</pubDate>
+      <itunes:duration>00:34:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
