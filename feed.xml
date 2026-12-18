@@ -704,5 +704,14 @@
       <itunes:duration>00:47:50</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Abraham Beto Turquie · Vayigash 4</title>
+      <description>Rab Abraham Beto Turquie · Vayigash 4</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-turquie/Rab%20Abraham%20Beto%20Turquie%20%C2%B7%20Vayigash%204.mp3" length="34919468" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Abraham Beto Turquie · Vayigash 4.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 19:33:09 -0000</pubDate>
+      <itunes:duration>00:36:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
