@@ -713,5 +713,23 @@
       <itunes:duration>00:36:22</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Abraham Beto Turquie · Vayeji Efraim y Menashe</title>
+      <description>Rab Abraham Beto Turquie · Vayeji Efraim y Menashe</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-turquie/Rab%20Abraham%20Beto%20Turquie%20%C2%B7%20Vayeji%20Efraim%20y%20Menashe.mp3" length="11655596" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Abraham Beto Turquie · Vayeji Efraim y Menashe.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 19:32:04 -0000</pubDate>
+      <itunes:duration>00:12:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rab Abraham Beto Turquie · Shemot 1</title>
+      <description>Rab Abraham Beto Turquie · Shemot 1</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-turquie/Rab%20Abraham%20Beto%20Turquie%20%C2%B7%20Shemot%201.mp3" length="21603500" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Abraham Beto Turquie · Shemot 1.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 19:32:28 -0000</pubDate>
+      <itunes:duration>00:22:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
